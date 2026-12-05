@@ -1,0 +1,12 @@
+customer_id,name,age,email,purchase_amount,city
+C001,Aarav,21,aarav@gmail.com,1500,Bengaluru
+C002,Diya,25,,2200,Hyderabad
+C003,Rohan,-5,rohan@gmail.com,900,Chennai
+C004,Ananya,22,ananya@gmail.com,-500,Mumbai
+C005,Kabir,twenty,kabir@gmail.com,1800,Delhi
+C006,Meera,24,meera@gmail.com,1200,Bengaluru
+C002,Diya,25,,2200,Hyderabad
+C007,Arjun,30,invalid-email,2500,Pune
+C008,Sara,19,sara@gmail.com,,Kochi
+C009,Vihaan,27,vihaan@gmail.com,3200,Hyderabad
+
